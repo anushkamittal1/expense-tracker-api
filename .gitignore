@@ -3,6 +3,6 @@ __pycache__/
 .env
 *.sqlite3
 *.db
-venv/
+.venv/
 .idea/
 *.log
