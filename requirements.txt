@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+sqlalchemy
+pydantic
+python-jose[cryptography]
+passlib[bcyrpt]
+python-multipart
+slowapi
+
